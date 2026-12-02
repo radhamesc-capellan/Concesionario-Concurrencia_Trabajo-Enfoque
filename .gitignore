@@ -1,0 +1,26 @@
+# Archivos compilados y paquetes Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+
+# Carpetas de compilación y distribución
+build/
+nbbuild/
+dist/
+nbdist/
+target/
+
+# Archivos locales y de configuración de NetBeans
+nbproject/private/
+nbactions.xml
+nb-configuration.xml
+
+# Archivos de sistema y temporales
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
